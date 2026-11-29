@@ -16,7 +16,7 @@ Interactive 2D ray-tracing simulator for thick spherical lenses built in Python 
   - **Right-click:** Place a point light source anywhere in the scene.
   - **Sliders:** Adjust refractive index $n$, radii of curvature $|R_1|, |R_2|$, thickness $e$, and Cauchy dispersion $B$ in real time.
   - **Buttons:** Reset the light source to parallel beam, toggle converging/diverging lens type, and switch between 1 and 2 lenses.
-- **Live Quantitative Readout:** Displays the paraxial focal length $f'$ (Gullstrand's formula) and longitudinal chromatic aberration $\Delta f' = f'_{\text{red}} - f'_{\text{blue}}$ for the selected lens.
+- **Live Quantitative Readout:** Displays the paraxial focal length $f'$ (Gullstrand's formula) and longitudinal chromatic aberration $`\Delta f' = f'_{\text{red}} - f'_{\text{blue}}`$ for the selected lens.
 
 ## Physics Model
 
