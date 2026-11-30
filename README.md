@@ -31,3 +31,7 @@ Interactive 2D ray-tracing simulator for thick spherical lenses built in Python 
 - `optics.py` — Pure physics engine (`Ray`, `SphericalDiopter`, `ThickLens`, `OpticalSystem`).
 - `plot.py` — Matplotlib rendering utilities for lenses and rays.
 - `main.py` — Event-driven interactive loop (mouse callbacks, sliders, buttons, live HUD).
+
+## Future Improvements
+
+- **Full Object–Image Ray Tracing:** Extend the simulator to trace extended objects (including virtual ray extensions) to directly visualize real and virtual image formation, magnification, and image inversion.
