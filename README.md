@@ -35,3 +35,7 @@ Interactive 2D ray-tracing simulator for thick spherical lenses built in Python 
 ## Future Improvements
 
 - **Full Object–Image Ray Tracing:** Extend the simulator to trace extended objects (including virtual ray extensions) to directly visualize real and virtual image formation, magnification, and image inversion.
+
+## Documentation
+
+- [Technical Note: 2D Ray Tracing & Chromatic Dispersion](2d_ray_tracing_technical_note.pdf)
